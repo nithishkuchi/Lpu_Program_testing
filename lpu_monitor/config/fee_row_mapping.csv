@@ -11,16 +11,16 @@ P701,After 10th,Dip.in Architectural Assistantship
 P501,After 10th,DMLT
 P135,After 10+2 (12th),B.Tech - all branches / B Tech [ 2+2 with international credit transfer option] (except CSE/ IT)
 P135-Y,After 10+2 (12th),B.Tech - all branches / B Tech [ 2+2 with international credit transfer option] (except CSE/ IT)
-P135-NNB,After 10+2 (12th),B.Tech. CSE- Data Science with ML/ B.Tech . (CSE- Cloud Computing and Gen AI)/ B.Tech. (CSE - Artificial Intelligence and Data Science)/ B.Tech. (ECE - Semiconductor and VLSI Design)/ B.Tech (ECE - Artificial Intelligence and Automation)/ B.Tech (Civil - AI and ML)
-P135-NN9,After 10+2 (12th),B.Tech. CSE- Data Science with ML/ B.Tech . (CSE- Cloud Computing and Gen AI)/ B.Tech. (CSE - Artificial Intelligence and Data Science)/ B.Tech. (ECE - Semiconductor and VLSI Design)/ B.Tech (ECE - Artificial Intelligence and Automation)/ B.Tech (Civil - AI and ML)
+P135-NNB,After 10+2 (12th),B.Tech. (ECE - Semiconductor and VLSI Design)/ B.Tech (ECE - Artificial Intelligence and Automation)/ B.Tech (Civil - AI and ML)
+P135-NN9,After 10+2 (12th),B.Tech. (ECE - Semiconductor and VLSI Design)/ B.Tech (ECE - Artificial Intelligence and Automation)/ B.Tech (Civil - AI and ML)
 P132,After 10+2 (12th),"B.Tech - (CSE/ IT), B Tech (CSE) [ 2+2 with international credit transfer option]"
 P132-Y,After 10+2 (12th),"B.Tech - (CSE/ IT), B Tech (CSE) [ 2+2 with international credit transfer option]"
-P132-NNM,After 10+2 (12th),B.Tech. CSE- Data Science with ML/ B.Tech . (CSE- Cloud Computing and Gen AI)/ B.Tech. (CSE - Artificial Intelligence and Data Science)/ B.Tech. (ECE - Semiconductor and VLSI Design)/ B.Tech (ECE - Artificial Intelligence and Automation)/ B.Tech (Civil - AI and ML)
+P132-NNM,After 10+2 (12th),B.Tech. CSE- Data Science with ML/ B.Tech . (CSE- Cloud Computing and Gen AI)/ B.Tech. (CSE - Artificial Intelligence and Data Science)
 P132-NNK,After 10+2 (12th),B.Tech. (CSE - AI and Data Engineering)
 P132-NNL,After 10+2 (12th),B.Tech. (CSE - Software Product Engineering)
 P132-NNAA,After 10+2 (12th),B.Tech (CSE - AI and Data Analytics)
-P132-NNAH,After 10+2 (12th),B.Tech. CSE- Data Science with ML/ B.Tech . (CSE- Cloud Computing and Gen AI)/ B.Tech. (CSE - Artificial Intelligence and Data Science)/ B.Tech. (ECE - Semiconductor and VLSI Design)/ B.Tech (ECE - Artificial Intelligence and Automation)/ B.Tech (Civil - AI and ML)
-P132-NNAB,After 10+2 (12th),B.Tech. CSE- Data Science with ML/ B.Tech . (CSE- Cloud Computing and Gen AI)/ B.Tech. (CSE - Artificial Intelligence and Data Science)/ B.Tech. (ECE - Semiconductor and VLSI Design)/ B.Tech (ECE - Artificial Intelligence and Automation)/ B.Tech (Civil - AI and ML)
+P132-NNAH,After 10+2 (12th),B.Tech. CSE- Data Science with ML/ B.Tech . (CSE- Cloud Computing and Gen AI)/ B.Tech. (CSE - Artificial Intelligence and Data Science)
+P132-NNAB,After 10+2 (12th),B.Tech. CSE- Data Science with ML/ B.Tech . (CSE- Cloud Computing and Gen AI)/ B.Tech. (CSE - Artificial Intelligence and Data Science)
 P132-NNAK,After 10+2 (12th),B.Tech. (CSE - Artificial Intelligence and Machine Learning) / B.Tech. (CSE - Robotics and Artificial Intelligence)
 P132-NNS,After 10+2 (12th),B.Tech. (CSE- Generative AI) [Gen AI]
 P132-NNT,After 10+2 (12th),B.Tech. (CSE - Computer Science and Business Systems)
@@ -38,7 +38,7 @@ P138-NNB,After 10+2 (12th),B.Tech. (ME - Artificial Intelligence and Machine Lea
 P13E,After 10+2 (12th),B.Tech - all branches / B Tech [ 2+2 with international credit transfer option] (except CSE/ IT)
 P137,After 10+2 (12th),B.Tech - all branches / B Tech [ 2+2 with international credit transfer option] (except CSE/ IT)
 P137-Y,After 10+2 (12th),B.Tech - all branches / B Tech [ 2+2 with international credit transfer option] (except CSE/ IT)
-P137-NN3,After 10+2 (12th),B.Tech. CSE- Data Science with ML/ B.Tech . (CSE- Cloud Computing and Gen AI)/ B.Tech. (CSE - Artificial Intelligence and Data Science)/ B.Tech. (ECE - Semiconductor and VLSI Design)/ B.Tech (ECE - Artificial Intelligence and Automation)/ B.Tech (Civil - AI and ML)
+P137-NN3,After 10+2 (12th),B.Tech. (ECE - Semiconductor and VLSI Design)/ B.Tech (ECE - Artificial Intelligence and Automation)/ B.Tech (Civil - AI and ML)
 P136,After 10+2 (12th),B.Tech - all branches / B Tech [ 2+2 with international credit transfer option] (except CSE/ IT)
 P13A,After 10+2 (12th),B.Tech - all branches / B Tech [ 2+2 with international credit transfer option] (except CSE/ IT)
 P13AF,After 10+2 (12th),B.Tech. (Robotics and Automation)
@@ -168,7 +168,7 @@ P133-L,Lateral Entry/Other Programmes(After 3 yrs. Diploma),B.Tech. [Lateral Ent
 P138-L,Lateral Entry/Other Programmes(After 3 yrs. Diploma),B.Tech. [Lateral Entry]
 P138-LN1,Lateral Entry/Other Programmes(After 3 yrs. Diploma),B.Tech. [Lateral Entry]
 P137-L,Lateral Entry/Other Programmes(After 3 yrs. Diploma),B.Tech. [Lateral Entry]
-P137-LN1,Lateral Entry/Other Programmes(After 3 yrs. Diploma),B.Tech. [Lateral Entry] (Construction Technology)
+P137-LN1,Lateral Entry/Other Programmes(After 3 yrs. Diploma),B.Tech. [Lateral Entry]
 P136-L,Lateral Entry/Other Programmes(After 3 yrs. Diploma),B.Tech. [Lateral Entry]
 P13A-L,Lateral Entry/Other Programmes(After 3 yrs. Diploma),B.Tech. [Lateral Entry]
 P13AF-L,Lateral Entry/Other Programmes(After 3 yrs. Diploma),B.Tech. [Lateral Entry] (Robotics and Automation)
@@ -198,8 +198,8 @@ P521-LN5,Lateral Entry/Other Programmes(After 3 yrs. Diploma),B.Sc. (Optometry) 
 P521-LN6,Lateral Entry/Other Programmes(After 3 yrs. Diploma),B.Sc. (Anaesthesia and Operation Theatre Technology) [Lateral Entry]
 P521-LNC,Lateral Entry/Other Programmes(After 3 yrs. Diploma),B.Sc. (Medical Radiology and Imaging Technology) [Lateral Entry]
 P521-LN7,Lateral Entry/Other Programmes(After 3 yrs. Diploma),B.Sc. (Cardiovascular Technology) [Lateral Entry]
-P371-NNAF,After Graduation,MBA/ MBA [ 1+1 with international credit transfer option]
-P371-YNAF,After Graduation,MBA/ MBA [ 1+1 with international credit transfer option]
+P371-NNAF,After Graduation,"""MBA/ MBA [ 1+1 with international credit transfer option]"
+P371-YNAF,After Graduation,"""MBA/ MBA [ 1+1 with international credit transfer option]"
 P370-NN2F,After Graduation,MBA (International Business)
 P370-NN3F,After Graduation,MBA (Hospital and Healthcare Management)
 P370-NNAF,After Graduation,MBA (Digital and Social Media Marketing)
